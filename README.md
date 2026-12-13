@@ -21,7 +21,6 @@ Dart · Flutter · Go · SQL (PostgreSQL, Oracle) · Firebase · Supabase · Git
 
 ## Beyond code
 - [Teaching a 3-day Flutter & Go workshop with GDG]
-- [Hackathons / pitch competitions you want to mention]
 
 ## Contact
-[LinkedIn link] · [email you want recruiters to use]
+[[LinkedIn link]](https://www.linkedin.com/in/sultan-abbas-978730260/) · sultanabbas018@gmail.com
